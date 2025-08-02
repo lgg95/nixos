@@ -26,11 +26,6 @@
   };
   console.keyMap = "fr";
   
-  fonts.packages = [
-   pkgs.nerd-fonts.hack
-   pkgs.jetbrains-mono
-  ];
-
   services.pulseaudio.enable = false;
   security.rtkit.enable = true;
   services.pipewire = {
