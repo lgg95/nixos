@@ -19,6 +19,8 @@
   services.xserver.enable = true;
   services.displayManager.gdm.enable = true;
   services.desktopManager.gnome.enable = true;
+  
+  programs.hyprland.enable = true;
 
   services.xserver.xkb = {
     layout = "fr";
@@ -42,12 +44,17 @@
     packages = with pkgs; [];
   };
 
-  services.displayManager = {
-    autoLogin.enable = true;
-    autoLogin.user = "lgg";
-  };
+  #services.displayManager = {
+   # autoLogin.enable = true;
+   # autoLogin.user = "lgg";
+  #};
 
-  environment.systemPackages = with pkgs; [];
+  environment.systemPackages = with pkgs; [
+    kitty
+    waybar
+    wofi
+    nwg-look
+   ];
 
   environment.gnome.excludePackages = with pkgs; [
      gnome-maps
