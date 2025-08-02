@@ -32,7 +32,6 @@
     ranger
     fastfetch
     oh-my-posh
-    kitty
     proton-pass
     protonvpn-gui
     obsidian
