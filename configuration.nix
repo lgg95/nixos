@@ -52,8 +52,6 @@
     autoLogin.user = "lgg";
   };
 
-  nixpkgs.config.allowUnfree = true;
-
   environment.systemPackages = with pkgs; [];
 
   environment.gnome.excludePackages = with pkgs; [
